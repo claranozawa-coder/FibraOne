@@ -1,8 +1,8 @@
 # FibraOne 🌐
 
-Novo site da loja **Fibra One**, desenvolvido com HTML, CSS e JavaScript.
+Novo site da loja **Fibra One**, em desenvolvimento com HTML, CSS e JavaScript.
 
-🔗 Acesse: [www.fibraone.com.br](https://www.fibraone.com.br)
+> 🚧 Projeto ainda não publicado. O site oficial atual da loja é outro; este repositório guarda a nova versão que estou criando.
 
 ## Sobre o projeto
 
